@@ -1,0 +1,46 @@
+# Ile expa wypada za jeden wykopany blok kamienia
+xp-amount: 1
+
+# drop = wypada kulka expa z bloku, give = exp od razu trafia do gracza
+mode: drop
+
+# Czy dawac exp w trybie kreatywnym
+creative: false
+
+# Czy dawac exp, jesli kamien wykopano z Silk Touch
+silk-touch: true
+
+# Lista blokow (nazwy z Material). Mozesz dopisywac wlasne.
+blocks:
+  - STONE
+  - COBBLESTONE
+  - MOSSY_COBBLESTONE
+  - GRANITE
+  - POLISHED_GRANITE
+  - DIORITE
+  - POLISHED_DIORITE
+  - ANDESITE
+  - POLISHED_ANDESITE
+  - DEEPSLATE
+  - COBBLED_DEEPSLATE
+  - POLISHED_DEEPSLATE
+  - DEEPSLATE_BRICKS
+  - DEEPSLATE_TILES
+  - TUFF
+  - CALCITE
+  - DRIPSTONE_BLOCK
+  - BASALT
+  - SMOOTH_BASALT
+  - POLISHED_BASALT
+  - BLACKSTONE
+  - POLISHED_BLACKSTONE
+  - GILDED_BLACKSTONE
+  - NETHERRACK
+  - END_STONE
+  - STONE_BRICKS
+  - MOSSY_STONE_BRICKS
+  - CRACKED_STONE_BRICKS
+  - SANDSTONE
+  - RED_SANDSTONE
+  - SMOOTH_STONE
+  - OBSIDIAN
